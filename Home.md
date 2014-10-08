@@ -1,0 +1,1 @@
+Parity is an open source technology platform for trading venues.
