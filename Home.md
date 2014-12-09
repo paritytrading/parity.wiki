@@ -2,6 +2,6 @@ Parity is an open source technology platform for trading venues.
 
 ## Table of Contents
 
-- [[Releases]]: download Parity
+- Download Parity from **[[Releases]]**
 
-- [[Connectivity]]: implementations of the network protocols used by Parity Trading System
+- See **[[Connectivity]]** for a list of implementations of the network protocols used by Parity Trading System
