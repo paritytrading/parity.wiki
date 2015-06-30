@@ -1,3 +1,5 @@
 Here are implementations of the network protocols used by Parity Trading System:
 
 - [Parity Network Protocols](https://github.com/jvirtanen/parity/tree/master/parity-net) and [Nassau](https://github.com/jvirtanen/nassau) (Java, reference implementation)
+
+- [Parity PMD](https://github.com/jvirtanen/node-parity-pmd) (Node)
