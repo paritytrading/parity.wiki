@@ -7,3 +7,4 @@ Project | Protocols | Environment | Notes
 **[Philadelphia](https://github.com/paritytrading/philadelphia)** | FIX | Java | Reference implementation
 **[Helix](https://github.com/penberg/helix)** | PMD, MoldUDP64 | C, C++ |
 **[Parity PMD](https://github.com/jvirtanen/node-parity-pmd)** | PMD | Node |
+**[Parity POE](https://github.com/jvirtanen/node-parity-poe)** | POE | Node |
