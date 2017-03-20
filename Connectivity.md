@@ -2,7 +2,7 @@ Here are implementations of the network protocols used by Parity Trading System:
 
 Project | Protocols | Environment | Notes
 --------|-----------|-------------|------
-**[Parity Network Protocols](https://github.com/paritytrading/parity/tree/master/parity-net)** | POE, PMD, PMR | Java | Reference implementation
+**[Parity Network Protocols](https://github.com/paritytrading/parity/tree/master/libraries/net)** | POE, PMD, PMR | Java | Reference implementation
 **[Nassau](https://github.com/paritytrading/nassau)** | SoupBinTCP, MoldUDP64 | Java | Reference implementation
 **[Philadelphia](https://github.com/paritytrading/philadelphia)** | FIX | Java | Reference implementation
 **[Helix](https://github.com/penberg/helix)** | PMD, MoldUDP64 | C, C++ |
