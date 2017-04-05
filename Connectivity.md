@@ -8,3 +8,4 @@ Project | Protocols | Environment | Notes
 **[Helix](https://github.com/penberg/helix)** | PMD, MoldUDP64 | C, C++ |
 **[Parity PMD](https://github.com/jvirtanen/node-parity-pmd)** | PMD | Node |
 **[Parity POE](https://github.com/jvirtanen/node-parity-poe)** | POE | Node |
+**[SoupBinTCP](https://github.com/jvirtanen/node-soupbintcp)** | SoupBinTCP | Node |
